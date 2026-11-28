@@ -17,6 +17,12 @@ When an event offers the **Chosen Cheese** relic, Cheese Tax plays *the cheese t
 
 ## Installation
 
+### Steam Workshop (recommended)
+
+Subscribe on the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3847535613), then enable **Cheese Tax** under *Settings → Mod Settings*.
+
+### Manual
+
 1. Download `CheeseTax.zip` from the [latest release](../../releases/latest).
 2. Extract it into the game's `mods` folder. Create the folder if it doesn't exist. You should end up with `mods/CheeseTax/CheeseTax.dll`, `CheeseTax.json` and `CheeseTax.ogg`.
 
