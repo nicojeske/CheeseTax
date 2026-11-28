@@ -1,0 +1,12 @@
+{
+  "id": "CheeseTax",
+  "name": "Cheese Tax",
+  "author": "njeske",
+  "description": "Plays the cheese tax song whenever an event offers the Chosen Cheese relic.",
+  "version": "v1.0.0",
+  "min_game_version": "0.111.0",
+  "has_pck": false,
+  "has_dll": true,
+  "dependencies": [],
+  "affects_gameplay": false
+}
