@@ -1,5 +1,7 @@
 # 🧀 Cheese Tax
 
+> **Disclaimer:** This mod is vibecoded. It was written with an AI coding assistant.
+
 **A Slay the Spire 2 mod.** If you find a room full of cheese, you will pay the cheese tax.
 
 When an event offers the **Chosen Cheese** relic, Cheese Tax plays *the cheese tax song*. In the current game version that is the **Room Full of Cheese** event (Acts 1 and 2), whose *Search* option grants the relic.

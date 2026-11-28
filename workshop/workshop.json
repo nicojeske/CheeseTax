@@ -1,0 +1,12 @@
+{
+  "title": "Cheese Tax",
+  "description": "[b]Disclaimer:[/b] This mod is vibecoded. It was written with an AI coding assistant.\n\nIf you find a room full of cheese, you will pay the cheese tax.\n\nWhen an event offers the [b]Chosen Cheese[/b] relic, Cheese Tax plays [i]the cheese tax song[/i]. In the current game version that's the [b]Room Full of Cheese[/b] event (Acts 1 and 2), whose [i]Search[/i] option grants the relic.\n\n[h2]Features[/h2]\n[list]\n[*]The song starts as soon as the Chosen Cheese option appears.\n[*]It keeps playing while you're in the event and stops when you leave the room (or when the song ends).\n[*]It uses the game's SFX volume slider.\n[*]It works in multiplayer. Only the player whose event offers the cheese hears it.\n[*]It doesn't change gameplay, so it won't block multiplayer lobbies.\n[*]No dependencies. BaseLib isn't required.\n[/list]\n\n[h2]Trying it out[/h2]\nStart a run, open the dev console (~) and enter:\n[code]event ROOM_FULL_OF_CHEESE[/code]\n\nTested against game version v0.111.1.",
+  "visibility": "public",
+  "changeNote": "Initial release (v1.0.0).",
+  "tags": [
+    "Audio",
+    "Humor"
+  ],
+  "dependencies": [],
+  "contentDescriptors": []
+}
